@@ -3,7 +3,7 @@ fastapi>=0.110.0
 uvicorn[standard]>=0.28.0
 
 # Base de Datos & ORM
-sqlalchemy>=2.0.28
+sqlalchemy[asyncio]>=2.0.28
 asyncpg>=0.29.0
 alembic>=1.13.1
 

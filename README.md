@@ -119,3 +119,12 @@ Todos los errores siguen el formato `{"detail": "mensaje"}` con el status code
 correcto (401 no autenticado, 403 sin permiso, 404 no encontrado, 409 email
 duplicado, 422 validación, 429 rate limit). Todo query de datos se filtra por
 `user_id` del token.
+
+## Documentación
+
+La documentación completa está en [`docs/`](docs/README.md):
+
+- [Primeros pasos](docs/getting-started.md) · [Arquitectura](docs/architecture.md) · [Desarrollo](docs/development.md)
+- [Referencia de API](docs/api/README.md) · [Modelo de datos](docs/data-model.md)
+- [Seguridad](docs/auth-and-security.md) · [Configuración](docs/configuration.md) · [Despliegue](docs/deployment.md)
+- [Roadmap de diagnostics](docs/diagnostics-roadmap.md) · [Troubleshooting](docs/troubleshooting.md)

@@ -7,6 +7,9 @@ ENV/
 # Variables de entorno (¡nunca subir credenciales!)
 .env
 
+# Configuración de despliegue con credenciales (DATABASE_URL y JWT_SECRET)
+apprunner-config.json
+
 # Archivos temporales y de caché de Python
 __pycache__/
 *.py[cod]
